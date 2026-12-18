@@ -1,19 +1,13 @@
 class Solution {
     public int missingNumber(int[] arr) {
         int n = arr.length;
-        int i = 0;
-        while(i<arr.length){
-            if(arr[i]==n || arr[i]==i) i++;
-            else{
-                int idx = arr[i];
-                int temp = arr[idx];
-                arr[idx] = arr[i];
-                arr[i] = temp;
-            }
+        int sum = 0;
+        for(int i=0;i<n;i++){
+            sum += arr[i];
         }
-        for(i=0;i<arr.length;i++){
-            if(arr[i]!=i) return i;
-        }
-        return n;
+        int totalSum;
+        if(n%2!=0) totalSum = n * ((n+1)/2);
+        else totalSum = n*(n/2) + (n/2);
+        return totalSum - sum;
     }
 }
