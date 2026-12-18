@@ -11,6 +11,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0119-pascals-triangle-ii) |
+| [0189-rotate-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -39,6 +40,7 @@
 | [0002-add-two-numbers](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
@@ -125,6 +127,7 @@
 | [0141-linked-list-cycle](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
