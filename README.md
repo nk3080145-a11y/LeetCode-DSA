@@ -63,6 +63,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0242-valid-anagram) |
 ## Backtracking
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | [0141-linked-list-cycle](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0645-set-mismatch) |
@@ -116,6 +118,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0645-set-mismatch) |
 ## Two Pointers
