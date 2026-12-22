@@ -13,6 +13,7 @@
 | [0119-pascals-triangle-ii](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0189-rotate-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0493-reverse-pairs](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0493-reverse-pairs) |
@@ -128,6 +129,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
