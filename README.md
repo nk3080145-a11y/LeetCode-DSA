@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0066-plus-one) |
@@ -53,6 +54,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/nk3080145-a11y/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
